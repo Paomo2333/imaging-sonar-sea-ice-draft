@@ -17,8 +17,10 @@ This repository provides a general processing framework and a runnable
 reference implementation for upward-looking 2D imaging sonar. Its configurable
 initial parameters illustrate the workflow; they are not universal thresholds
 or a complete reproduction package for any particular survey.
-It does not contain field sonar data, navigation records, manual annotations,
-or formal research products. The repository is a self-contained public-release
+The repository includes a small set of field sonar pings and corresponding
+interpolated depth and attitude values for demonstration. It does not include
+the full survey, navigation trajectories, manual masks, or formal research
+products. The repository is a self-contained public-release
 copy and does not read from or modify any external research workspace.
 
 The current input adapter is designed primarily for Oculus NetCDF files
@@ -66,7 +68,7 @@ imaging-sonar-sea-ice-draft/
 ├── ice_sonar_pipeline/       # Core processing modules
 ├── config/                   # Generic example configuration
 ├── docs/                     # Method, input format, and release checks
-├── examples/                 # Synthetic test-data generation only
+├── examples/                 # Synthetic input generator and field demonstration
 ├── tests/                    # Geometry and attitude-correction tests
 ├── convert_oculus_to_netcdf.py # Oculus raw-log conversion entry point
 ├── run_pipeline.py           # Command-line entry point
@@ -104,6 +106,13 @@ labels v2 `.oculus` support as experimental. The conversion extra constrains
 without modifying any installed third-party source file.
 
 ## Input data
+
+A small set of field observations is
+available in [`examples/field_demo/`](examples/field_demo/). It contains 30
+selected pings and the corresponding depth and attitude inputs. See its README
+for provenance, processing instructions, and limitations. The remaining
+observations may be made available from the corresponding author upon reasonable
+request and subject to permission.
 
 Sea-ice draft reconstruction requires two synchronized input files:
 
@@ -207,8 +216,7 @@ disable it, or set a finite `postprocess.max_gap_s` to limit supported gap filli
 
 ## Synthetic smoke test
 
-No field observations are distributed with this repository. A small artificial
-dataset can be generated to verify installation, input reading, and pipeline
+A small artificial dataset can be generated to verify installation, input reading, and pipeline
 integration:
 
 ```bash
@@ -223,7 +231,7 @@ environments.
 ## Optional manual masks
 
 The repository does not include observation-derived manual masks. Users may
-provide their own remove-only polygon mask through `--manual-mask-json`. Any
+provide their own remove-only polygon masks through `--manual-mask-json`. Any
 manual editing should be reported explicitly in the method and results.
 
 ## Checks required for a new dataset
@@ -244,7 +252,8 @@ The supplied `.gitignore` excludes `.oculus` logs, NetCDF, MAT, HDF5, CSV,
 NumPy arrays, images, animations, result directories, manual masks, local
 configurations, and archives by default. Always inspect `git status` and the
 staged diff and perform a content scan before publishing; ignore rules alone
-are not a complete safeguard.
+are not a complete safeguard. The selected files in `examples/field_demo/` are
+explicit exceptions.
 
 ## Citation, third-party acknowledgment, and license
 

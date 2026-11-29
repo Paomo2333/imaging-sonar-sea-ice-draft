@@ -14,7 +14,9 @@ AUV motion data.
 
 ## 项目定位
 
-本项目公开通用的成像声呐处理思路、基础流程和可运行的参考实现。仓库参数为可调整的初始值，不代表适合所有声呐和观测环境，也不构成特定航次研究结果的完整复现包。项目不包含任何现场原始数据、导航记录、人工标注或正式科研结果。当前目录是独立整理的 GitHub 发布副本，不会读取或修改其他科研工作目录。
+本项目公开通用的成像声呐处理思路、基础流程和可运行的参考实现。仓库参数为可调整的初始值，不代表适合所有声呐和观测环境，也不构成特定航次研究结果的完整复现包。项目包含少量实测声呐 ping 与对应插值得到的深度和姿态；不包含完整航次数据、导航轨迹、人工掩膜或正式科研结果。其余观测数据可在合理请求并获许可后由通讯作者提供。当前目录是独立整理的 GitHub 发布副本，不会读取或修改其他科研工作目录。
+
+真实观测示例的内容、原始帧编号和运行方法见 [`examples/field_demo/`](examples/field_demo/README.md)。
 
 当前输入适配器重点面向 `oculus-python` 导出的 Oculus NetCDF 数据结构。其他二维成像声呐可以复用核心算法，但需要先将回波矩阵、时间及采样几何信息适配至 [`docs/INPUT_FORMAT.md`](docs/INPUT_FORMAT.md) 规定的接口。仓库对 `.oculus` 文件的解析依赖外部项目 [`oculus-python`](https://gitlab.gbar.dtu.dk/fletho/oculus-python)，并不包含该库的源码。
 
@@ -166,7 +168,7 @@ python run_from_config.py --config config/example_run.json
 
 ## 人工掩膜
 
-仓库不包含任何基于真实观测生成的人工掩膜。如果使用者有自己的 remove-only polygon mask，可通过 `--manual-mask-json` 显式提供。人工编辑必须在方法和结果中单独披露。
+仓库不包含基于真实观测生成的人工掩膜。如果使用者有自己的 remove-only polygon mask，可通过 `--manual-mask-json` 显式提供。人工编辑必须在方法和结果中单独披露。
 
 ## 重要检查项
 

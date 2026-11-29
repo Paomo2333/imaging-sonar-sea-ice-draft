@@ -59,6 +59,8 @@ the supplied depth is referenced to the sea surface.
 
 ## Data policy
 
-No field observations, navigation records, manual annotations, or derived
-survey products are included. The generator in `examples/` creates artificial
-inputs only for software testing and does not represent real ice morphology.
+Selected sonar pings and matching depth and attitude values are included in
+[`examples/field_demo/`](../examples/field_demo/README.md). The full survey,
+navigation trajectories, manual masks, and formal survey products are not
+included. The generator in `examples/` creates artificial inputs only for
+software testing and does not represent real ice morphology.

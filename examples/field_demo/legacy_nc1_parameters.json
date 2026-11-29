@@ -1,0 +1,32 @@
+{
+  "gray": {
+    "weak_floor": 0.13,
+    "post_floor": 0.1,
+    "center_min_level": 0.32,
+    "center_attenuation": 0.02,
+    "lobe_attenuation": 0.05
+  },
+  "binary": {
+    "high_q": 86.0,
+    "low_q": 66.0,
+    "window_down_m": 0.95,
+    "window_up_m": 0.55,
+    "closing_y_m": 0.25,
+    "closing_z_m": 0.08,
+    "min_area_m2": 0.03,
+    "min_y_span_m": 0.65,
+    "opening_y_m": 0.05,
+    "opening_z_m": 0.05,
+    "hole_area_m2": 0.03
+  },
+  "selection": {
+    "mode": "fixed"
+  },
+  "attitude": {
+    "roll_sign": 1,
+    "pitch_sign": 1
+  },
+  "grid": {
+    "range_scale": 1.0
+  }
+}
