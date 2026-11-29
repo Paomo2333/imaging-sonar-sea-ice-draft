@@ -11,6 +11,13 @@ covering raw `.oculus`-to-NetCDF preprocessing and reconstruction of
 along-track sea-ice draft from upward-looking two-dimensional sonar, AUV depth,
 and vehicle attitude data.
 
+## Processing workflow in the paper
+
+The animation below illustrates the sonar image-processing workflow presented
+in the paper.
+
+![Sonar image-processing workflow presented in the paper](docs/figures/manuscript_sonar_workflow.gif)
+
 ## Field data demonstration
 
 The animation shows how 30 sonar images are processed using parameters from

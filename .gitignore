@@ -49,6 +49,7 @@ examples/generated/
 *.tiff
 *.gif
 !examples/field_demo/sonar_workflow_30pings.gif
+!docs/figures/manuscript_sonar_workflow.gif
 *.mp4
 *.avi
 *.zip

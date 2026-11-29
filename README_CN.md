@@ -12,6 +12,12 @@ This repository provides a research reference pipeline for reconstructing
 along-track sea-ice draft from upward-looking 2D imaging sonar and synchronized
 AUV motion data.
 
+## 论文中的处理流程
+
+下面是论文中声呐图像处理流程的动态展示。
+
+![论文中的声呐图像处理流程](docs/figures/manuscript_sonar_workflow.gif)
+
 ## 实测数据演示
 
 下面展示 30 帧实测声呐图像的处理过程。演示使用本研究的参数，未使用人工掩膜。播放速度仅用于展示；示例数据和运行方法见[这里](examples/field_demo/README.md)。
