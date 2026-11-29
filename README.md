@@ -2,7 +2,7 @@
 
 [English](README.md) | [中文](README_CN.md)
 
-> Last updated: 2026-09-16
+> Last updated: 2026-11-29
 
 **Version 1.0.0**
 
@@ -10,6 +10,15 @@ A research reference implementation for Blueprint Subsea Oculus imaging sonar,
 covering raw `.oculus`-to-NetCDF preprocessing and reconstruction of
 along-track sea-ice draft from upward-looking two-dimensional sonar, AUV depth,
 and vehicle attitude data.
+
+## Field data demonstration
+
+The animation below shows the processing workflow for 30 selected field
+sonar pings, using the historical NC1 selected parameters without manual masks.
+The playback rate is for visualization and does not represent real time. The
+[demo data and instructions](examples/field_demo/README.md) are included.
+
+![Thirty-ping sonar processing demonstration](examples/field_demo/sonar_workflow_30pings.gif)
 
 ## Scope
 

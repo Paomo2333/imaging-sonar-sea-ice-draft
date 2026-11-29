@@ -2,7 +2,7 @@
 
 [English](README.md) | [中文](README_CN.md)
 
-> 更新日期：2026-09-16
+> 更新日期：2026-11-29
 
 **Version 1.0.0**
 
@@ -11,6 +11,12 @@
 This repository provides a research reference pipeline for reconstructing
 along-track sea-ice draft from upward-looking 2D imaging sonar and synchronized
 AUV motion data.
+
+## 实测数据演示
+
+下面展示 30 帧实测声呐数据的处理流程，采用老基线 NC1 选定参数，不使用人工掩膜。播放速度仅用于展示，不代表实际采样时间。数据和运行方法见[示例说明](examples/field_demo/README.md)。
+
+![30 帧声呐处理流程演示](examples/field_demo/sonar_workflow_30pings.gif)
 
 ## 项目定位
 

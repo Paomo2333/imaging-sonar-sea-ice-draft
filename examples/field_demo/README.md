@@ -18,6 +18,9 @@ not a continuous sequence of every acquired ping.
   the original zero-based ping index, the sonar ping number, and Unix timestamp.
 - `legacy_nc1_parameters.json`: the historical NC1 selected gray-suppression
   and binary segmentation parameters, plus the selected roll sign.
+- `sonar_workflow_30pings.gif`: a six-panel workflow visualization of these
+  pings, rendered with the selected parameters and no manual masks. The 4 fps
+  playback is for presentation, not real-time sampling.
 
 The demo NetCDF has 30 ping entries indexed 0–29. These are **not** the
 original ping indices: use `source_ping_index` or `ping_index.csv` to trace
