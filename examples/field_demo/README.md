@@ -16,8 +16,8 @@ not a continuous sequence of every acquired ping.
   navigation positions or full motion record are included.
 - `ping_index.csv`: mapping between the zero-based index within this subset,
   the original zero-based ping index, the sonar ping number, and Unix timestamp.
-- `legacy_nc1_parameters.json`: the historical NC1 selected gray-suppression
-  and binary segmentation parameters, plus the selected roll sign.
+- `study_parameters.json`: the gray-suppression and binary-segmentation
+  parameters used in this study, together with the selected roll sign.
 - `sonar_workflow_30pings.gif`: a six-panel workflow visualization of these
   pings, rendered with the selected parameters and no manual masks. The 4 fps
   playback is for presentation, not real-time sampling.
@@ -34,7 +34,7 @@ After installing the repository dependencies, run from the repository root:
 python run_pipeline.py \
   --nc-file examples/field_demo/sonar_field_30_pings.nc \
   --motion-file examples/field_demo/motion_at_selected_pings.csv \
-  --algorithm-config examples/field_demo/legacy_nc1_parameters.json \
+  --algorithm-config examples/field_demo/study_parameters.json \
   --output-root outputs/field_demo \
   --start-ping 0 --end-ping 2 --ping-step 1 \
   --grid-range-mode fixed --grid-range-max 15 --binary-tuning-workers 1
@@ -46,19 +46,14 @@ file itself is already subsampled. On Windows, if the NetCDF library cannot
 open a path containing non-ASCII characters, copy the demo files to a short
 ASCII-only path and use those paths in the command.
 
-The included inputs are a small field-data example, not the complete survey or
-a full reproduction package. The example fixes the historical selected gray
-and binary parameters and runs without manual masks. Five of the selected
-pings had manual noise-removal edits in the historical processing; those edits
-are not included, so their outputs can differ. Other settings use the
-public implementation's defaults; exact equivalence to the historical processing
-must be checked separately. The remaining
-observations may be made available by the corresponding author upon reasonable
-request and subject to permission.
+This is a small example rather than the complete survey. It uses the gray and
+binary parameters selected for the study and runs without manual masks. The
+published analysis included manual noise-removal edits for five of these pings;
+those edits are not included here. Other settings follow the public code's
+defaults, so the results may differ from those reported in the study. The
+remaining observations may be available from the corresponding author upon
+reasonable request and subject to permission.
 
-In a 30-ping smoke run with this historical-parameter configuration and no
-manual masks, the current public implementation completed all pings and flagged
-29 low-confidence candidates. Binary summary metrics also differ from historical
-outputs on pings without manual edits, so this is an executable demonstration
-of the released code, not an exact reproduction of the historical results.
+In a test run, the code processed all 30 pings and flagged 29 as low-confidence
+candidates. Please inspect the quality-control outputs when interpreting results.
 

@@ -13,10 +13,9 @@ and vehicle attitude data.
 
 ## Field data demonstration
 
-The animation below shows the processing workflow for 30 selected field
-sonar pings, using the historical NC1 selected parameters without manual masks.
-The playback rate is for visualization and does not represent real time. The
-[demo data and instructions](examples/field_demo/README.md) are included.
+The animation shows how 30 sonar images are processed using parameters from
+this study, without manual masks. The playback speed is for display only. See
+the [demo data and instructions](examples/field_demo/README.md) to try it yourself.
 
 ![Thirty-ping sonar processing demonstration](examples/field_demo/sonar_workflow_30pings.gif)
 

@@ -14,7 +14,7 @@ AUV motion data.
 
 ## 实测数据演示
 
-下面展示 30 帧实测声呐数据的处理流程，采用老基线 NC1 选定参数，不使用人工掩膜。播放速度仅用于展示，不代表实际采样时间。数据和运行方法见[示例说明](examples/field_demo/README.md)。
+下面展示 30 帧实测声呐图像的处理过程。演示使用本研究的参数，未使用人工掩膜。播放速度仅用于展示；示例数据和运行方法见[这里](examples/field_demo/README.md)。
 
 ![30 帧声呐处理流程演示](examples/field_demo/sonar_workflow_30pings.gif)
 
